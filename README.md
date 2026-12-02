@@ -2,7 +2,7 @@
 
 An interactive Business Intelligence & OLAP Analytics web application built with **Streamlit**, **Plotly**, **Pandas**, and **Statsmodels**. Designed for executive decision-making across 5 Egyptian retail branches (`Cairo`, `Alexandria`, `Giza`, `New Capital`, and `Mansoura`) from 2025 to 2026.
 
-🔗 **Live Dashboard URL:** `[Add your Streamlit Community Cloud URL after deploying]`
+🔗 **Live Dashboard URL:** https://egypt-retail-bi-3zygollyxk7vkt7w8vyutt.streamlit.app
 
 ---
 
